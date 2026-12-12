@@ -21,8 +21,6 @@ By day I work on telecom and geospatial data (network performance monitoring, co
 | [**PokeHop**](https://github.com/kevindupas/pokehop) | Move Pokémon from old saves to newer games in one hop, with PKHeX legality checks. Tauri + Rust |
 | [**Mimoe**](https://github.com/kevindupas/mimoe) | Self-hosted, end-to-end encrypted shared clipboard between phone and computer |
 | [**Rowise**](https://github.com/kevindupas/Rowise) | Open-source database client (PostgreSQL, MySQL, SQLite) with GeoJSON on a map. Tauri + Rust |
-| [**Halter**](https://github.com/BaguetteLabs/halter) | A native macOS home for Claude Code. Tauri + Rust, no Electron |
-| [**Vigie**](https://github.com/BaguetteLabs/vigie) | macOS notch companion for AI coding agent sessions. Swift / SwiftUI |
 | [**FST-LAB**](https://github.com/kevindupas/fstlab) | Web platform for building research experiments with images and sound |
 | [**powersaves-rea**](https://github.com/kevindupas/powersaves-rea) | Reverse engineering of the Datel PowerSaves 3DS. It failed, and the failure is documented |
 | [**network-metrics SDKs**](https://github.com/kevindupas/capacitor-network-metrics-sdk) | Network quality measurement for [Android](https://github.com/kevindupas/android-network-metrics-sdk), [iOS](https://github.com/kevindupas/ios-network-metrics-sdk) and Capacitor |
