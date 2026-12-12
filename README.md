@@ -1,30 +1,40 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" alt="Kévin Dupas — Software Engineer" width="100%">
-</picture>
+## Hey, I'm Kévin 👋
 
-<p>
-  <a href="https://www.linkedin.com/in/kevin-dupas/"><img src="https://img.shields.io/badge/LinkedIn-kevin--dupas-555?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://kevindupas.com/"><img src="https://img.shields.io/badge/Website-kevindupas.com-555?style=flat-square" alt="Website"></a>
-</p>
+Software engineer in Toulouse 🇫🇷. I spend my evenings building apps I want to use myself: desktop tools, mobile apps, and the odd Pokémon side quest.
 
-### About
+[LinkedIn](https://www.linkedin.com/in/kevin-dupas/) · [kevindupas.com](https://kevindupas.com/)
 
-Software Engineer in Toulouse. I build desktop apps, mobile apps and dev tools, mostly with **Tauri, Rust, React, Swift and Laravel**.
+<br>
 
-By day I work on telecom and geospatial data (network performance monitoring, coverage maps) at Planet Network International. I also freelance and teach web and mobile development.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://github.com/kevindupas/pokehop/raw/main/app/src-tauri/icons/128x128.png" width="48" align="left">
+      <a href="https://github.com/kevindupas/pokehop"><b>PokeHop</b></a><br>
+      <sub>Move your Pokémon from old saves to newer games, in one hop.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://github.com/kevindupas/mimoe/raw/main/desktop/src-tauri/icons/128x128.png" width="48" align="left">
+      <a href="https://github.com/kevindupas/mimoe"><b>Mimoe</b></a><br>
+      <sub>Self-hosted, end-to-end encrypted clipboard between phone and computer.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://github.com/kevindupas/Rowise/raw/main/public/logo.png" width="48" align="left">
+      <a href="https://github.com/kevindupas/Rowise"><b>Rowise</b></a><br>
+      <sub>Database client for PostgreSQL, MySQL and SQLite, with maps for geo data.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://github.com/kevindupas/fstlab/raw/main/public/logo/favicon.png" width="48" align="left">
+      <a href="https://github.com/kevindupas/fstlab"><b>FST-LAB</b></a><br>
+      <sub>Build research experiments with images and sound.</sub>
+    </td>
+  </tr>
+</table>
 
-### Projects
+<br>
 
-| | |
-|---|---|
-| [**PokeHop**](https://github.com/kevindupas/pokehop) | Move Pokémon from old saves to newer games in one hop, with PKHeX legality checks. Tauri + Rust |
-| [**Mimoe**](https://github.com/kevindupas/mimoe) | Self-hosted, end-to-end encrypted shared clipboard between phone and computer |
-| [**Rowise**](https://github.com/kevindupas/Rowise) | Open-source database client (PostgreSQL, MySQL, SQLite) with GeoJSON on a map. Tauri + Rust |
-| [**FST-LAB**](https://github.com/kevindupas/fstlab) | Web platform for building research experiments with images and sound |
-| [**powersaves-rea**](https://github.com/kevindupas/powersaves-rea) | Reverse engineering of the Datel PowerSaves 3DS. It failed, and the failure is documented |
-| [**network-metrics SDKs**](https://github.com/kevindupas/capacitor-network-metrics-sdk) | Network quality measurement for [Android](https://github.com/kevindupas/android-network-metrics-sdk), [iOS](https://github.com/kevindupas/ios-network-metrics-sdk) and Capacitor |
+Also: a [failed but documented](https://github.com/kevindupas/powersaves-rea) attempt at reverse engineering the PowerSaves 3DS, and network measurement SDKs for [Android](https://github.com/kevindupas/android-network-metrics-sdk), [iOS](https://github.com/kevindupas/ios-network-metrics-sdk) and [Capacitor](https://github.com/kevindupas/capacitor-network-metrics-sdk).
 
-### Stack
-
-<img src="https://skillicons.dev/icons?i=rust,tauri,react,ts,swift,kotlin,laravel,php,postgres,python,docker,git&perline=12" alt="Stack">
+<sub>Mostly Rust · Tauri · React · Swift · Laravel</sub>
