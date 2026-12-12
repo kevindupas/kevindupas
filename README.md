@@ -10,25 +10,23 @@
 
 ### About
 
-Software Engineer at **Planet Network International**, based in Toulouse.
+Software Engineer in Toulouse. I build desktop apps, mobile apps and dev tools, mostly with **Tauri, Rust, React, Swift and Laravel**.
 
-I work on the **RPM System™**, a multi-operator network performance monitoring platform used by telecom regulators across sub-Saharan Africa. Most of my work sits where software meets **geospatial and telecom data**: coverage mapping, RF propagation models, drive-test and crowdsourced measurements, and the pipelines that turn them into maps and reports for regulators.
+By day I work on telecom and geospatial data (network performance monitoring, coverage maps) at Planet Network International. I also freelance and teach web and mobile development.
 
-- Geospatial data: coverage maps, propagation modelling (Okumura–Hata), GeoJSON / Shapefile / KMZ, vector tiles (PMTiles)
-- Network QoS: measurement SDKs for Android, iOS and Capacitor, multi-operator benchmarking
-- Deployments with regulators in Benin, Guinea, Burundi, Mozambique, Ghana, Eswatini, Botswana and Zimbabwe, in an ITU Study Group 12 context
+### Projects
 
-I also freelance, and teach Laravel, React Native, SQL, JavaScript and Agile at EPSI, MediaSchool, ESG, Digital College and La Passerelle.
+| | |
+|---|---|
+| [**PokeHop**](https://github.com/kevindupas/pokehop) | Move Pokémon from old saves to newer games in one hop, with PKHeX legality checks. Tauri + Rust |
+| [**Mimoe**](https://github.com/kevindupas/mimoe) | Self-hosted, end-to-end encrypted shared clipboard between phone and computer |
+| [**Rowise**](https://github.com/kevindupas/Rowise) | Open-source database client (PostgreSQL, MySQL, SQLite) with GeoJSON on a map. Tauri + Rust |
+| [**Halter**](https://github.com/BaguetteLabs/halter) | A native macOS home for Claude Code. Tauri + Rust, no Electron |
+| [**Vigie**](https://github.com/BaguetteLabs/vigie) | macOS notch companion for AI coding agent sessions. Swift / SwiftUI |
+| [**FST-LAB**](https://github.com/kevindupas/fstlab) | Web platform for building research experiments with images and sound |
+| [**powersaves-rea**](https://github.com/kevindupas/powersaves-rea) | Reverse engineering of the Datel PowerSaves 3DS. It failed, and the failure is documented |
+| [**network-metrics SDKs**](https://github.com/kevindupas/capacitor-network-metrics-sdk) | Network quality measurement for [Android](https://github.com/kevindupas/android-network-metrics-sdk), [iOS](https://github.com/kevindupas/ios-network-metrics-sdk) and Capacitor |
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=laravel,php,postgres,python,rust,tauri,react,ts,kotlin,swift,docker,git&perline=12" alt="Stack">
-
-### Open source
-
-| Project | |
-|---|---|
-| [android-network-metrics-sdk](https://github.com/kevindupas/android-network-metrics-sdk) | Network quality metrics on Android |
-| [ios-network-metrics-sdk](https://github.com/kevindupas/ios-network-metrics-sdk) | Network quality metrics on iOS |
-| [capacitor-network-metrics-sdk](https://github.com/kevindupas/capacitor-network-metrics-sdk) | Capacitor plugin wrapping both |
-| [udp-echo-server](https://github.com/kevindupas/udp-echo-server) | UDP echo server for latency and packet-loss tests |
+<img src="https://skillicons.dev/icons?i=rust,tauri,react,ts,swift,kotlin,laravel,php,postgres,python,docker,git&perline=12" alt="Stack">
